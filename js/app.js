@@ -71,6 +71,12 @@
       document.body.setAttribute('data-view', 'select');
     }
 
+    function swapLocations() {
+      const temp = startLocationSelect.value;
+      startLocationSelect.value = endLocationSelect.value;
+      endLocationSelect.value = temp;
+    }
+
     function showMapPage() {
       document.body.setAttribute('data-view', 'map');
       requestAnimationFrame(() => {

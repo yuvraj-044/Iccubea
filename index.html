@@ -125,27 +125,40 @@
               <span class="step-line"></span>
               <span class="step-item"><span class="step-dot">3</span>Map</span>
             </div>
+            <div class="route-intro">
+              <div class="route-intro-badge">📍 Campus Wayfinding</div>
+              <h3>Plan Your Route</h3>
+              <p>Choose your starting point and destination to view the best walking path on the map.</p>
+            </div>
             <h2>Find Route</h2>
             <label for="startLocationSelect">From</label>
             <select id="startLocationSelect">
               <option value="">Select start point</option>
             </select>
 
+            <div class="swap-row">
+              <button type="button" class="swap-btn" onclick="swapLocations()" aria-label="Swap start and destination">
+                ⇅ Swap Locations
+              </button>
+            </div>
+
             <label for="endLocationSelect">To</label>
             <select id="endLocationSelect">
               <option value="">Select destination</option>
             </select>
 
-            <button id="routeBtn" class="action-btn" style="margin-top:8px">Generate Route</button>
+            <button id="routeBtn" class="action-btn" style="margin-top:12px">Generate Route →</button>
             <button id="clearRouteBtn" class="action-btn danger">Clear Route</button>
+
+            <div class="route-tips">
+              <div class="route-tip"><span>🗺️</span> Full-screen route map opens next</div>
+              <div class="route-tip"><span>📱</span> Optimized for mobile touch</div>
+            </div>
           </section>
         </div>
       </aside>
 
       <div class="map-panel" id="mapWrapper">
-        <button class="back-to-inputs-btn" onclick="showInputPage()">← Change Locations</button>
-        <div class="route-summary-pill" id="routeSummaryPill"></div>
-
         <div class="map-empty-state glass" id="mapEmptyState">
           <div class="overlay-label">Map status</div>
           <h3>Bring the campus to life</h3>
@@ -153,6 +166,11 @@
         </div>
         <!-- Canvas is manipulated via JS -->
         <canvas id="mapCanvas"></canvas>
+
+        <div class="map-bottom-bar">
+          <div class="route-summary-pill" id="routeSummaryPill"></div>
+          <button class="back-to-inputs-btn" onclick="showInputPage()">← Change Locations</button>
+        </div>
       </div>
     </div>
   </div>
