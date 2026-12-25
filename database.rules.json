@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "mapData": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'Xcu1lv5d8CaGy59uY9cXqQGPbeP2'",
+      ".validate": "newData.hasChildren(['nodes', 'roads', 'locations'])"
+    },
+    "mapImage": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'Xcu1lv5d8CaGy59uY9cXqQGPbeP2'",
+      ".validate": "newData.isString() && newData.val().length < 2000000"
+    }
+  }
+}
