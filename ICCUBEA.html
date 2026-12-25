@@ -1739,7 +1739,7 @@
       }
 
       // Draw Locations Labels
-      ctx.font = "700 13px Manrope, sans-serif";
+      ctx.font = "700 18px Manrope, sans-serif";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
 
@@ -1748,21 +1748,21 @@
         if (!n) return;
 
         // Tag background
-        const padding = 6;
+        const padding = 9;
         const metrics = ctx.measureText(loc.name);
         const w = metrics.width + padding * 2;
-        const h = 24;
+        const h = 30;
         const x = n.x - w / 2;
-        const y = n.y - h - 12; // Above node
+        const y = n.y - h - 13; // Above node
 
         // Shadow
-        ctx.shadowBlur = 8;
-        ctx.shadowColor = "rgba(73, 54, 35, 0.22)";
+        ctx.shadowBlur = 9;
+        ctx.shadowColor = "rgba(73, 54, 35, 0.24)";
 
         // Box
-        ctx.fillStyle = "rgba(255, 251, 244, 0.92)";
+        ctx.fillStyle = "rgba(255, 251, 244, 0.96)";
         ctx.beginPath();
-        ctx.roundRect(x, y, w, h, 6);
+        ctx.roundRect(x, y, w, h, 7);
         ctx.fill();
 
         // Pointer triangle
@@ -1779,7 +1779,7 @@
 
         // Map pin icon on node
         ctx.fillStyle = "#ad6542";
-        ctx.beginPath(); ctx.arc(n.x, n.y, 4, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(n.x, n.y, 5, 0, Math.PI * 2); ctx.fill();
       });
     }
   </script>
